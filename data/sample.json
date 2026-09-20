@@ -1,0 +1,321 @@
+{
+  "collected_on": "2026-09-20",
+  "rule": "first 20 distinct outbound hosts per directory, in HTML order, infrastructure and social hosts removed",
+  "sources": [
+    {
+      "tool": "Lovable",
+      "url": "https://madewithlovable.com/"
+    },
+    {
+      "tool": "Bolt",
+      "url": "https://madewithbolt.com/"
+    },
+    {
+      "tool": "Replit",
+      "url": "https://madewithreplit.com/"
+    }
+  ],
+  "sample_size": 50,
+  "sites": [
+    {
+      "tool": "Lovable",
+      "host": "donckelektro.nl",
+      "url": "https://donckelektro.nl/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "snake-survival.lovable.app",
+      "url": "https://snake-survival.lovable.app/",
+      "hosting": "builder subdomain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "blueprintbuddy-b2c.lovable.app",
+      "url": "https://blueprintbuddy-b2c.lovable.app/",
+      "hosting": "builder subdomain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "challengebrew.com",
+      "url": "https://challengebrew.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "evebcn.com",
+      "url": "https://evebcn.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "aplicativos.poker",
+      "url": "https://aplicativos.poker/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "podprime.ai",
+      "url": "https://podprime.ai/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "kraflio.com",
+      "url": "https://kraflio.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "liquid-log-glow.lovable.app",
+      "url": "https://liquid-log-glow.lovable.app/",
+      "hosting": "builder subdomain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "student-os.net",
+      "url": "https://student-os.net/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "kalyvox.ai",
+      "url": "https://kalyvox.ai/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "apeguard.drdavecoin.xyz",
+      "url": "https://apeguard.drdavecoin.xyz/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "realpropertyplanning.com",
+      "url": "https://realpropertyplanning.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "pixelco.io",
+      "url": "https://pixelco.io/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "gradloom.app",
+      "url": "https://gradloom.app/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "consile.app",
+      "url": "https://consile.app/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "archive-shop-store.lovable.app",
+      "url": "https://archive-shop-store.lovable.app/",
+      "hosting": "builder subdomain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "mfax.to",
+      "url": "https://mfax.to/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "startupfa.me",
+      "url": "https://startupfa.me/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Lovable",
+      "host": "www.toolify.ai",
+      "url": "https://www.toolify.ai/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "glittery-blini-4413ef.netlify.app",
+      "url": "https://glittery-blini-4413ef.netlify.app/",
+      "hosting": "platform subdomain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "bright-fairy-d9ba10.netlify.app",
+      "url": "https://bright-fairy-d9ba10.netlify.app/",
+      "hosting": "platform subdomain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "sell-me-this-pen.netlify.app",
+      "url": "https://sell-me-this-pen.netlify.app/",
+      "hosting": "platform subdomain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "prilo.ai",
+      "url": "https://prilo.ai/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "mynextchore.com",
+      "url": "https://mynextchore.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "eden.pm",
+      "url": "https://eden.pm/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "siamferry.com",
+      "url": "https://siamferry.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "zombiepalooza.app",
+      "url": "https://zombiepalooza.app/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "zingy-cannoli-9cacce.netlify.app",
+      "url": "https://zingy-cannoli-9cacce.netlify.app/",
+      "hosting": "platform subdomain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "www.dachly.com",
+      "url": "https://www.dachly.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "banvibecoders.com",
+      "url": "https://banvibecoders.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "www.openmark.co",
+      "url": "https://www.openmark.co/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "www.clean-url.com",
+      "url": "https://www.clean-url.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "coupleshub.io",
+      "url": "https://coupleshub.io/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "grepjob.com",
+      "url": "https://grepjob.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "tetdle.com",
+      "url": "https://tetdle.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Bolt",
+      "host": "toolsapp.work",
+      "url": "https://toolsapp.work/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "wellnestai.app",
+      "url": "https://wellnestai.app/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "barbertherapy.ca",
+      "url": "https://barbertherapy.ca/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "apexlegacyco.com",
+      "url": "https://apexlegacyco.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "thepasswordgen.app",
+      "url": "https://thepasswordgen.app/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "salesorgmapper.com",
+      "url": "https://salesorgmapper.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "estimatorai.fun",
+      "url": "https://estimatorai.fun/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "sparkarcanum.xyz",
+      "url": "https://sparkarcanum.xyz/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "joyloop.ai",
+      "url": "https://joyloop.ai/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "tagyourride.com",
+      "url": "https://tagyourride.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "ontapseo.com",
+      "url": "https://ontapseo.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "yourwatchlists.com",
+      "url": "https://yourwatchlists.com/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "sarasota.tech",
+      "url": "https://sarasota.tech/",
+      "hosting": "own domain"
+    },
+    {
+      "tool": "Replit",
+      "host": "moovcounter-phe.replit.app",
+      "url": "https://moovcounter-phe.replit.app/",
+      "hosting": "builder subdomain"
+    }
+  ]
+}
