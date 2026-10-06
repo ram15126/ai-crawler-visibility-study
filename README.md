@@ -1,5 +1,7 @@
 # Can AI crawlers read sites built with Lovable, Bolt and Replit?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23194288.svg)](https://doi.org/10.5281/zenodo.23194288)
+
 Measured on **20 September 2026** by [Ramakrishnan S](https://growwithram.in). Everything here
 is the working: the sampling rule, the measurement scripts, the raw results, and the pass that
 re-checked them with different methods.
