@@ -1,0 +1,185 @@
+{
+  "verified_on": "2026-09-20",
+  "checks": [
+    {
+      "host": "donckelektro.nl",
+      "first_run_raw_words": 498,
+      "second_run_raw_words": 500,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "snake-survival.lovable.app",
+      "first_run_raw_words": 368,
+      "second_run_raw_words": 370,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "blueprintbuddy-b2c.lovable.app",
+      "first_run_raw_words": 591,
+      "second_run_raw_words": 583,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "challengebrew.com",
+      "first_run_raw_words": 9,
+      "second_run_raw_words": 9,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "invisible: an AI crawler gets almost nothing"
+    },
+    {
+      "host": "evebcn.com",
+      "first_run_raw_words": 1346,
+      "second_run_raw_words": 1349,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "partly visible: most of the page needs JavaScript"
+    },
+    {
+      "host": "aplicativos.poker",
+      "first_run_raw_words": 705,
+      "second_run_raw_words": 705,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "podprime.ai",
+      "first_run_raw_words": 9,
+      "second_run_raw_words": 9,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "invisible: an AI crawler gets almost nothing"
+    },
+    {
+      "host": "kraflio.com",
+      "first_run_raw_words": 1391,
+      "second_run_raw_words": 1400,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "liquid-log-glow.lovable.app",
+      "first_run_raw_words": 4,
+      "second_run_raw_words": 4,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "too little content to judge"
+    },
+    {
+      "host": "student-os.net",
+      "first_run_raw_words": 7,
+      "second_run_raw_words": 7,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "invisible: an AI crawler gets almost nothing"
+    },
+    {
+      "host": "audit.amazingsupport.co.uk",
+      "first_run_raw_words": 10,
+      "second_run_raw_words": 10,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "too little content to judge"
+    },
+    {
+      "host": "kalyvox.ai",
+      "first_run_raw_words": 1867,
+      "second_run_raw_words": 1889,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "apeguard.drdavecoin.xyz",
+      "first_run_raw_words": 11,
+      "second_run_raw_words": 11,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "invisible: an AI crawler gets almost nothing"
+    },
+    {
+      "host": "realpropertyplanning.com",
+      "first_run_raw_words": 190,
+      "second_run_raw_words": 191,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "pixelco.io",
+      "first_run_raw_words": 8,
+      "second_run_raw_words": 8,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "invisible: an AI crawler gets almost nothing"
+    },
+    {
+      "host": "gradloom.app",
+      "first_run_raw_words": 7,
+      "second_run_raw_words": 7,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "invisible: an AI crawler gets almost nothing"
+    },
+    {
+      "host": "consile.app",
+      "first_run_raw_words": 949,
+      "second_run_raw_words": 952,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    },
+    {
+      "host": "archive-shop-store.lovable.app",
+      "first_run_raw_words": 7,
+      "second_run_raw_words": 7,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "invisible: an AI crawler gets almost nothing"
+    },
+    {
+      "host": "mfax.to",
+      "first_run_raw_words": 60,
+      "second_run_raw_words": 60,
+      "stable": true,
+      "served_by": "Cloudflare",
+      "empty_root_div": true,
+      "verdict": "partly visible: most of the page needs JavaScript"
+    },
+    {
+      "host": "startupfa.me",
+      "first_run_raw_words": 1542,
+      "second_run_raw_words": 1553,
+      "stable": true,
+      "served_by": "Vercel",
+      "empty_root_div": false,
+      "verdict": "readable: the text is in the HTML"
+    }
+  ]
+}

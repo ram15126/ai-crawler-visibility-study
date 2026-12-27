@@ -40,17 +40,25 @@ SKIP = (
 MALFORMED = ("zombiepalooza.ap",)
 
 
+def skipped(host):
+    """Full domains must match the whole host or its parent domain; fragments (no dot, or ending in a dot) match anywhere."""
+    return any((host == s or host.endswith("." + s)) if "." in s.strip(".") and not s.endswith(".") and not s.startswith("fonts.g")
+               else s in host for s in SKIP)
+
+
 def collect(source, refetch):
     if refetch:
         req = urllib.request.Request(source["url"], headers={"User-Agent": UA})
         html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
         open(source["file"], "w", encoding="utf-8").write(html)
     html = open(source["file"], encoding="utf-8", errors="ignore").read()
+    # The badge strip at the foot of a directory is not a list of projects (corrected 27 December 2026).
+    html = html.split("Featured on")[0]
 
     seen, sites = set(), []
     for url in re.findall(r'href="(https?://[^"]+)"', html):
         host = re.sub(r"^https?://", "", url).split("/")[0].lower()
-        if any(s in host for s in SKIP) or host in seen or host in MALFORMED:
+        if skipped(host) or host in seen or host in MALFORMED:
             continue
         seen.add(host)
         sites.append({

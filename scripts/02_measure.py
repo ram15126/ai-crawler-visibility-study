@@ -2,8 +2,8 @@
 
 For every site in sample.json:
   1. robots.txt is read first and obeyed. A site that disallows us is skipped and recorded.
-  2. One plain HTTP request, no JavaScript run. This is what GPTBot, ClaudeBot and
-     PerplexityBot get (Vercel/MERJ, Dec 2024: none of them execute JavaScript).
+  2. One plain HTTP request, no JavaScript run. GPTBot, ClaudeBot and PerplexityBot do
+     not run JavaScript either (Vercel/MERJ, Dec 2024), but a host may send them a finished copy.
   3. One headless-browser visit, JavaScript allowed. This is what a person sees.
   4. The two are compared.
 
