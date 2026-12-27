@@ -1,6 +1,6 @@
 {
-  "title": "AI crawler visibility of AI-built websites: 50 sites built with Lovable, Bolt and Replit",
-  "description": "Can AI crawlers read sites built with Lovable, Bolt and Replit? 50 sites from the builders' public showcases, each homepage fetched on 20 September 2026 twice: once without JavaScript, the way AI crawlers such as GPTBot and ClaudeBot read the web, and once in a headless browser. Of the 32 sites with enough content to judge, 20 sent almost no text without JavaScript. Includes the sample, raw results and the scripts. Write-up: https://www.growwithram.in/blog/can-ai-crawlers-read-ai-built-sites",
+  "title": "AI crawler visibility of AI-built websites: 48 sites built with Lovable, Bolt and Replit",
+  "description": "Can AI crawlers read sites built with Lovable, Bolt and Replit? 48 sites listed in three public directories, tested on 20 September 2026 in two ways: once without JavaScript, which AI crawlers such as GPTBot and ClaudeBot do not run either, and once in a headless browser. Of the 30 sites with enough content to judge, 20 were hidden or mostly hidden without JavaScript. Corrected 27 December 2026: version 1.0.0 counted two links that were not listings (50 sites, 32 judged); see the README. Includes the sample, raw results and the scripts. Write-up: https://www.growwithram.in/blog/can-ai-crawlers-read-ai-built-sites",
   "upload_type": "dataset",
   "creators": [
     {
